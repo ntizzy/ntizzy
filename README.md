@@ -37,7 +37,9 @@ After an earthquake, voice agents account for every resident and get each displa
   roll call    live re-plan    video
 ```
 
-- **My part:** the resident and household phone pages in 25 languages (RTL included), the coordinator console and map, the reunion flow and the audit screen
+- Browser voice agent (ElevenLabs) runs the roll call in 25 languages and writes to Postgres through structured tool calls to Supabase Edge Functions
+- Allocation engine proposes rooms under hard constraints (capacity, wheelchair access, pets); an atomic `hold_room()` in Postgres stops double-booking, and realtime pushes every change to the coordinator map
+- Briefings rendered as ElevenLabs audio plus a VEED lip-synced video in the warden's voice
 - Supabase Postgres + realtime + Edge Functions, ElevenLabs voice agent
 
 `TypeScript` `React` `Supabase` `ElevenLabs`
@@ -55,7 +57,9 @@ Shows a phone customer what their operator charges *new* customers for the same 
   live fetch    match verbatim checkout
 ```
 
-- **My part:** top committer (139 commits): the "type anything" price checker, the live wall, the phone UX and the whole pitch and Q&A pack
+- Keenable search + fetch reads operators' live new-customer prices; Claude extracts the price and quote, then code checks the quote appears verbatim on the page before it is shown
+- CREEM checkout priced at 20% of the proven gap; webhooks mint single-use discount codes so the next user's proof pack is free
+- Redis room state drives a live wall where verified quotes land on a price ladder in real time
 - An LLM reads the price, then code checks the quote word for word before it's shown
 
 `TypeScript` `Next.js` `Claude` `CREEM` `Keenable`
@@ -75,7 +79,9 @@ Box, keep goal or fight a friend with just a laptop webcam. Every punch becomes 
   web worker   rules        dashboards
 ```
 
-- **My part:** the gameplay layer of the Reflex Keeper goalkeeper mode (save grades, difficulty ramp, seeded replay tests), the UI kit and the API client
+- MediaPipe pose runs in a Web Worker; jab, cross, hook, uppercut, block, slip and duck are classified live from 3D landmarks and rendered in three.js
+- Online 1v1 over a WebSocket relay with 4-letter room codes; seeded whole-shootout replay tests for the goalkeeper mode
+- Game events batched into Snowflake; Dynamic Tables feed a Cortex `AI_COMPLETE` coach card (schema-validated JSON, grounded in a drill library via Cortex Search) and a Streamlit dashboard
 
 `TypeScript` `three.js` `MediaPipe` `Snowflake`
 
@@ -91,7 +97,9 @@ UK rail passengers are owed money for late trains but rarely claim. Paste an e-t
   regex parse   refund band   drafted
 ```
 
-- **My part:** most of the app: ticket parsing, refund bands, wallet, claim drafting and the final UI
+- Regex parser (with an LLM fallback) pulls operator, route, times, price and booking reference out of e-ticket emails
+- Delays matched against the timetable and Delay Repay bands (15-29 min 25%, 30-59 50%, 60+ full single, 120+ full return) applied as pure functions shared by every screen, so totals and claims can't disagree
+- Drafts a ready-to-submit claim with the booking ref, delay, amount and 28-day deadline
 
 `TypeScript` `React` `Tailwind` `Replit`
 
@@ -113,8 +121,10 @@ Every round all teams are offered the same random reward; taking it locks you ou
   stopping       lock changes     else claims it)
 ```
 
-- **Strategy:** a lockout dynamic program, opponent models built only from public lock states, and collision-aware pricing with a claim-rate damper
-- **Simulator + benchmark:** 1st in 29 of 30 simulated 24-team games against cutoff bots
+- Lockout dynamic program: accept X only if X > d[n] = V[n-1] - V[n-16], the value of the rounds a lockout costs; the threshold falls as the game ends
+- Opponent models from public state only: free at t-2 and locked at t-1 means they claimed, giving each opponent's P(claim | reward) in reward bins
+- Rewards priced as X * P(no free opponent claims it), with the DP refitted on these values and a claim-rate damper when claims keep colliding
+- Own simulator of the collision rule: 1st in 29 of 30 simulated 24-team games against cutoff bots
 
 `Python` `dynamic programming` `game theory`
 
