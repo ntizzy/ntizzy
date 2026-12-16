@@ -119,7 +119,6 @@ UK rail passengers are owed money for late trains but rarely claim. Paste an e-t
 | G-Research Quant Challenge | **1st of 40 teams**, Round 1 (2,000+ applicants) |
 | Imperial AI Hackathon poker bot | **Final table** of 200+ teams (8-max NLHE engine, Python) |
 | Build Circuit 26 | **Winner**, Voice & Video Agents track |
-| Maths | 7× BMO qualifier · 1st worldwide, Puzzle of the Week |
 
 ---
 
