@@ -48,7 +48,7 @@ p.append(T(40,190,'Naman Tiwari',64,TX,SANS,700,ls=-1))
 p.append(f'<text x="40" y="232" font-family="{SANS}" font-size="22" fill="{SUB}"><tspan font-weight="700" fill="{TX}">Quant trader.</tspan> Queen\'s Tower Capital · hackathon builder</text>')
 p.append(T(40,330,'1ST OF 20 · MILLENNIUM × AMPLIFYME',16,ACC,ls=2))
 p.append(T(40,354,'1ST OF 40 · G-RESEARCH ROUND 1',16,MUT,ls=2))
-p.append('</svg>'); save('hero.svg',p)
+p.append('</svg>'); save('hero-paths.svg',p)
 
 # ---------- pills ----------
 for name,label in [('pill-linkedin','LINKEDIN ↗'),('pill-repos','ALL REPOS ↗')]:
@@ -189,7 +189,7 @@ art=[f'<circle cx="400" cy="100" r="50" fill="none" stroke="#c8d3e6" stroke-opac
 mini('m-delay.svg','CORGI CAFE HACK · NOV 2026','delay-repay-bot',['Reads e-ticket emails and','works out the Delay Repay','refund band for each trip.'],art)
 
 # ---------- experience ----------
-W,H=1000,330; p=open_svg(W,H)
+W,H=1000,352; p=open_svg(W,H)
 rows=[('OCT 26 – NOW',"Queen's Tower Capital",'Quant trader/researcher · 1 of 8 first-years','+13.7%','IN 13 TRADING DAYS'),
       ('MAR – SEP 26','NewDay','AI · ML · data engineering intern','6k+','ACCOUNTS SCORED DAILY'),
       ('DEC 25 – JUN 26','A* AI','Lead AI developer · team of 15','10k+','USERS · £5K+ MRR')]
@@ -202,7 +202,7 @@ for i,(d,org,role,v,l) in enumerate(rows):
     p.append(T(84,y+34,org,26,TX,SANS,700,maxw=420)); p.append(T(84,y+60,role,17,SUB,SANS,maxw=560))
     p.append(T(960,y+30,v,30,ACC if i==0 else TX,SANS,700,anchor='end')); p.append(T(960,y+56,l,16,MUT,anchor='end',ls=1))
     if i<2: p.append(f'<line x1="84" y1="{y+78}" x2="960" y2="{y+78}" stroke="{ED}" stroke-width="1"/>')
-p.append('</svg>'); save('experience.svg',p)
+p.append('</svg>'); save('experience-timeline.svg',p)
 
 # ---------- footer ----------
 W,H=1000,300; p=open_svg(W,H)

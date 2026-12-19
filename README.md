@@ -1,6 +1,6 @@
 <!-- Naman Tiwari · profile README. Theme: Monte Carlo. Cards live in assets/. -->
 
-<img src="assets/hero.svg" width="100%" alt="Naman Tiwari. Quant trader at Queen's Tower Capital and hackathon builder, Computing at Imperial, London. 170 simulated price paths, with one coral path breaking out above the rest. 1st of 20 at Millennium × AmplifyME; 1st of 40 in G-Research Round 1." />
+<img src="assets/hero-paths.svg" width="100%" alt="Naman Tiwari. Quant trader at Queen's Tower Capital and hackathon builder, Computing at Imperial, London. 170 simulated price paths, with one coral path breaking out above the rest. 1st of 20 at Millennium × AmplifyME; 1st of 40 in G-Research Round 1." />
 
 <a href="https://www.linkedin.com/in/naman-tiwari-906935326/"><img src="assets/pill-linkedin.svg" height="40" alt="LinkedIn" /></a>&nbsp;
 <a href="https://github.com/ntizzy?tab=repositories"><img src="assets/pill-repos.svg" height="40" alt="All repos" /></a>
@@ -26,6 +26,6 @@
 
 <img src="assets/t-03.svg" width="100%" alt="03 Experience" />
 
-<img src="assets/experience.svg" width="100%" alt="Queen's Tower Capital, Oct 2026 to now: quant trader/researcher, 1 of 8 first-years, +13.7% in 13 trading days. NewDay, Mar to Sep 2026: AI, ML and data engineering intern, credit-risk model scoring 6k+ accounts daily. A* AI, Dec 2025 to Jun 2026: lead AI developer of a 15-person team, 10k+ users, £5k+ MRR." />
+<img src="assets/experience-timeline.svg" width="100%" alt="Queen's Tower Capital, Oct 2026 to now: quant trader/researcher, 1 of 8 first-years, +13.7% in 13 trading days. NewDay, Mar to Sep 2026: AI, ML and data engineering intern, credit-risk model scoring 6k+ accounts daily. A* AI, Dec 2025 to Jun 2026: lead AI developer of a 15-person team, 10k+ users, £5k+ MRR." />
 
 <img src="assets/footer.svg" width="100%" alt="Toolbox: Python, TypeScript, SQL, React, Next.js, Postgres, Supabase, AWS, Docker, Snowflake, Airflow, LightGBM, pandas, SageMaker, Haskell. Ask me about optimal stopping, O(1) hand evaluators, ML in production and RAG evals. Off screen: Zetamac 80, cricket and football 1st XI, Imperial PokerSoc, surfing. Currently building systematic strategies at QTC." />
