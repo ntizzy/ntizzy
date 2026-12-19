@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 634" width="500" height="634">
+<rect x="1" y="1" width="498" height="632" rx="16" fill="#07090d" stroke="#1c2230" stroke-width="2"/>
+<text x="30" y="48" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#ff7a59">FINAL TABLE OF 200+ · IMPERIAL AI HACKATHON</text>
+<text x="30" y="94" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="34" font-weight="700" fill="#f2f4f8" letter-spacing="-0.5">Poker bot</text>
+<text x="30" y="130" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="400" fill="#c8d0dc">8-max no-limit hold'em agent under a 10 ms</text>
+<text x="30" y="159" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="400" fill="#c8d0dc">limit. O(1) bitwise 7-card evaluator:</text>
+<text x="30" y="188" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="400" fill="#c8d0dc">49,205 rank keys, 8,192 flush masks;</text>
+<text x="30" y="217" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="400" fill="#c8d0dc">Beta-Binomial opponent ranges.</text>
+<rect x="30" y="238" width="82" height="30" rx="15" fill="none" stroke="#1c2230" stroke-width="2"/>
+<text x="42" y="259" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#c8d0dc">PYTHON</text>
+<rect x="120" y="238" width="91" height="30" rx="15" fill="none" stroke="#1c2230" stroke-width="2"/>
+<text x="132" y="259" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#c8d0dc">BITWISE</text>
+<rect x="219" y="238" width="130" height="30" rx="15" fill="none" stroke="#1c2230" stroke-width="2"/>
+<text x="231" y="259" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#c8d0dc">MONTE CARLO</text>
+<text x="30" y="310" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="700" fill="#ff7a59">&lt;1 ms</text>
+<text x="131.0" y="309" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="17" font-weight="400" fill="#8b95a8">2,000 EQUITY TRIALS</text>
+<g transform="translate(-518,310)"><rect x="560" y="24" width="416" height="272" rx="12" fill="#0d1119" stroke="#1c2230" stroke-width="1.5"/><text x="633.0" y="80" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#8b95a8" text-anchor="middle">A</text>
+<text x="657.0" y="80" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#8b95a8" text-anchor="middle">K</text>
+<text x="681.0" y="80" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#8b95a8" text-anchor="middle">Q</text>
+<text x="705.0" y="80" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#8b95a8" text-anchor="middle">J</text>
+<text x="729.0" y="80" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#8b95a8" text-anchor="middle">T</text>
+<text x="753.0" y="80" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#8b95a8" text-anchor="middle">9</text>
+<text x="777.0" y="80" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#8b95a8" text-anchor="middle">8</text>
+<text x="801.0" y="80" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#8b95a8" text-anchor="middle">7</text>
+<text x="825.0" y="80" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#8b95a8" text-anchor="middle">6</text>
+<text x="849.0" y="80" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#8b95a8" text-anchor="middle">5</text>
+<text x="873.0" y="80" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#8b95a8" text-anchor="middle">4</text>
+<text x="897.0" y="80" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#8b95a8" text-anchor="middle">3</text>
+<text x="921.0" y="80" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#8b95a8" text-anchor="middle">2</text>
+<text x="606" y="110" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#c8d0dc" text-anchor="middle">♠</text>
+<rect x="624" y="94" width="20" height="20" rx="3" fill="#ff7a59" fill-opacity="1"/>
+<rect x="648" y="94" width="20" height="20" rx="3" fill="#ff7a59" fill-opacity="1"/>
+<rect x="672" y="94" width="20" height="20" rx="3" fill="#ff7a59" fill-opacity="1"/>
+<rect x="696" y="94" width="20" height="20" rx="3" fill="#ff7a59" fill-opacity="1"/>
+<rect x="720" y="94" width="20" height="20" rx="3" fill="#c8d3e6" fill-opacity="0.08"/>
+<rect x="744" y="94" width="20" height="20" rx="3" fill="#c8d3e6" fill-opacity="0.08"/>
+<rect x="768" y="94" width="20" height="20" rx="3" fill="#c8d3e6" fill-opacity="0.08"/>
+<rect x="792" y="94" width="20" height="20" rx="3" fill="#c8d3e6" fill-opacity="0.08"/>
+<rect x="816" y="94" width="20" height="20" rx="3" fill="#c8d3e6" fill-opacity="0.08"/>
+<rect x="840" y="94" width="20" height="20" rx="3" fill="#c8d3e6" fill-opacity="0.08"/>
+<rect x="864" y="94" width="20" height="20" rx="3" fill="#c8d3e6" fill-opacity="0.08"/>
+<rect x="888" y="94" width="20" height="20" rx="3" fill="#c8d3e6" fill-opacity="0.08"/>
+<rect x="912" y="94" width="20" height="20" rx="3" fill="#c8d3e6" fill-opacity="0.08"/>
+<text x="606" y="134" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#ff7a59" text-anchor="middle">♥</text>
+<rect x="624" y="118" width="20" height="20" rx="3" fill="#ff7a59" fill-opacity="1"/>
+<rect x="648" y="118" width="20" height="20" rx="3" fill="#c8d3e6" fill-opacity="0.08"/>
+<rect x="672" y="118" width="20" height="20" rx="3" fill="#c8d3e6" fill-opacity="0.08"/>
+<rect x="696" y="118" width="20" height="20" rx="3" fill="#c8d3e6" fill-opacity="0.08"/>
+<rect x="720" y="118" width="20" height="20" rx="3" fill="#c8d3e6" fill-opacity="0.08"/>
+<rect x="744" y="118" width="20" height="20" rx="3" fill="#c8d3e6" fill-opacity="0.08"/>
+<rect x="768" y="118" width="20" height="20" rx="3" fill="#c8d3e6" fill-opacity="0.08"/>
+<rect x="792" y="118" width="20" height="20" rx="3" fill="#c8d3e6" fill-opacity="0.08"/>
+<rect x="816" y="118" width="20" height="20" rx="3" fill="#c8d3e6" fill-opacity="0.08"/>
+<rect x="840" y="118" width="20" height="20" rx="3" fill="#c8d3e6" fill-opacity="0.08"/>
+<rect x="864" y="118" width="20" height="20" rx="3" fill="#c8d3e6" fill-opacity="0.08"/>
+<rect x="888" y="118" width="20" height="20" rx="3" fill="#c8d3e6" fill-opacity="0.08"/>
+<rect x="912" y="118" width="20" height="20" rx="3" fill="#c8d3e6" fill-opacity="0.08"/>
+<text x="606" y="158" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#ff7a59" text-anchor="middle">♦</text>
+<rect x="624" y="142" width="20" height="20" rx="3" fill="#c8d3e6" fill-opacity="0.08"/>
+<rect x="648" y="142" width="20" height="20" rx="3" fill="#c8d3e6" fill-opacity="0.08"/>
+<rect x="672" y="142" width="20" height="20" rx="3" fill="#c8d3e6" fill-opacity="0.08"/>
+<rect x="696" y="142" width="20" height="20" rx="3" fill="#c8d3e6" fill-opacity="0.08"/>
+<rect x="720" y="142" width="20" height="20" rx="3" fill="#ff7a59" fill-opacity="1"/>
+<rect x="744" y="142" width="20" height="20" rx="3" fill="#c8d3e6" fill-opacity="0.08"/>
+<rect x="768" y="142" width="20" height="20" rx="3" fill="#c8d3e6" fill-opacity="0.08"/>
+<rect x="792" y="142" width="20" height="20" rx="3" fill="#c8d3e6" fill-opacity="0.08"/>
+<rect x="816" y="142" width="20" height="20" rx="3" fill="#c8d3e6" fill-opacity="0.08"/>
+<rect x="840" y="142" width="20" height="20" rx="3" fill="#c8d3e6" fill-opacity="0.08"/>
+<rect x="864" y="142" width="20" height="20" rx="3" fill="#c8d3e6" fill-opacity="0.08"/>
+<rect x="888" y="142" width="20" height="20" rx="3" fill="#c8d3e6" fill-opacity="0.08"/>
+<rect x="912" y="142" width="20" height="20" rx="3" fill="#c8d3e6" fill-opacity="0.08"/>
+<text x="606" y="182" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#c8d0dc" text-anchor="middle">♣</text>
+<rect x="624" y="166" width="20" height="20" rx="3" fill="#c8d3e6" fill-opacity="0.08"/>
+<rect x="648" y="166" width="20" height="20" rx="3" fill="#c8d3e6" fill-opacity="0.08"/>
+<rect x="672" y="166" width="20" height="20" rx="3" fill="#c8d3e6" fill-opacity="0.08"/>
+<rect x="696" y="166" width="20" height="20" rx="3" fill="#c8d3e6" fill-opacity="0.08"/>
+<rect x="720" y="166" width="20" height="20" rx="3" fill="#c8d3e6" fill-opacity="0.08"/>
+<rect x="744" y="166" width="20" height="20" rx="3" fill="#c8d3e6" fill-opacity="0.08"/>
+<rect x="768" y="166" width="20" height="20" rx="3" fill="#c8d3e6" fill-opacity="0.08"/>
+<rect x="792" y="166" width="20" height="20" rx="3" fill="#ff7a59" fill-opacity="1"/>
+<rect x="816" y="166" width="20" height="20" rx="3" fill="#c8d3e6" fill-opacity="0.08"/>
+<rect x="840" y="166" width="20" height="20" rx="3" fill="#c8d3e6" fill-opacity="0.08"/>
+<rect x="864" y="166" width="20" height="20" rx="3" fill="#c8d3e6" fill-opacity="0.08"/>
+<rect x="888" y="166" width="20" height="20" rx="3" fill="#c8d3e6" fill-opacity="0.08"/>
+<rect x="912" y="166" width="20" height="20" rx="3" fill="#c8d3e6" fill-opacity="0.08"/>
+<text x="600" y="236" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#c8d0dc" letter-spacing="1">7 CARDS → 52-BIT MASK</text>
+<text x="600" y="264" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#8b95a8" letter-spacing="1">RANK KEY → O(1) LOOKUP</text></g>
+</svg>

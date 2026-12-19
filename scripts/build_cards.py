@@ -7,7 +7,8 @@ def esc(t): return t.replace('&','&amp;').replace('<','&lt;').replace('>','&gt;'
 def wm(t,sz,ls=0): return len(t)*(0.6*sz+ls)
 def ws(t,sz,bold=False): return len(t)*sz*(0.58 if bold else 0.53)
 def save(n,parts):
-    s='\n'.join(parts); m.parseString(s); open(OUT+n,'w').write(s)
+    s='\n'.join(parts); m.parseString(s); open(OUT+n.replace('.svg','-v2.svg'),'w').write(s)
+MINIS=[]; MOBILE=[]  # card() arguments, reused for the phone versions below
 def open_svg(W,H,clip=True):
     p=[f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}">']
     p.append(f'<rect x="1" y="1" width="{W-2}" height="{H-2}" rx="16" fill="{BG}" stroke="{ED}" stroke-width="2"/>')
@@ -70,17 +71,9 @@ for i,(v,a,b) in enumerate(stats):
     p.append(T(x,124,a,16,SUB,maxw=210)); p.append(T(x,148,b,16,MUT,maxw=210))
 p.append('</svg>'); save('stats.svg',p)
 
-# ---------- section titles ----------
-for n,(num,title,right) in enumerate([('01','Trading & research','COMPETITIONS · 2026'),('02','Hackathon builds','TEAM PROJECTS · 2026'),
-                                      ('03','Experience','2025 – NOW'),('04','Activity','REDRAWN DAILY')]):
-    W,H=1000,84
-    p=[f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}">',
-       T(4,52,num,16,ACC,ls=2), T(48,56,title,34,TX,SANS,700,ls=-0.5,maxw=600), T(996,54,right,16,MUT,anchor='end',ls=2),
-       f'<line x1="2" y1="78" x2="998" y2="78" stroke="{ED}" stroke-width="2"/><line x1="2" y1="78" x2="40" y2="78" stroke="{ACC}" stroke-width="2"/>','</svg>']
-    save(f't-{num}.svg',p)
-
 # ---------- project cards ----------
 def card(fname,kicker,title,lines,chips,big,biglabel,illus):
+    MOBILE.append((fname,kicker,title,lines,chips,big,biglabel,illus))
     W,H=1000,320; p=open_svg(W,H)
     p.append(T(40,56,kicker,16,ACC,ls=1.5,maxw=480))
     p.append(T(40,104,title,34,TX,SANS,700,ls=-0.5,maxw=480))
@@ -171,6 +164,7 @@ card('p-clawback.svg','NS27 ARCTIC EXPRESS · 1 OF 200 FROM 1,500+','Clawback',
 
 # mini cards
 def mini(fname,kicker,title,lines,art,dx):
+    MINIS.append((fname,kicker,title,lines,dx))
     # 490-wide card on a 500-wide canvas, so two of them fill a row with a 20px gutter
     W,H=490,190; p=open_svg(W,H)
     p[0]=f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{-dx} 0 500 {H}" width="500" height="{H}">'
@@ -224,4 +218,73 @@ p.append(f'<text x="40" y="{y}" font-family="{MONO}" font-size="16" fill="{TX}" 
 p.append(f'<rect x="{40+wm("CURRENTLY · BUILDING SYSTEMATIC STRATEGIES AT QTC",16,2)+6:.0f}" y="{y-15}" width="10" height="18" fill="{ACC}"><animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/></rect>')
 assert y<H-20
 p.append('</svg>'); save('footer.svg',p)
+# ---------- phone versions (500 wide, served under 600px by <picture>) ----------
+def wrap(t,sz,maxw):
+    out=['']
+    for w in t.split():
+        c=(out[-1]+' '+w).strip()
+        if ws(c,sz)<=maxw: out[-1]=c
+        else: out.append(w)
+    return out
+def chiprow(p,items,x0,y,right):
+    x=x0
+    for c in items:
+        w=wm(c,16)+24
+        if x+w>right: x=x0; y+=40
+        p.append(f'<rect x="{x:.0f}" y="{y}" width="{w:.0f}" height="30" rx="15" fill="none" stroke="{ED}" stroke-width="2"/>')
+        p.append(T(round(x+12),y+21,c,16,SUB)); x+=w+8
+    return y+30
+# hero
+random.seed(7); W,H=500,360
+p=[f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}">',
+   f'<defs><clipPath id="c"><rect x="1" y="1" width="{W-2}" height="{H-2}" rx="16"/></clipPath></defs><g clip-path="url(#c)"><rect width="{W}" height="{H}" fill="{BG}"/>']
+def walk(mu,sd):
+    y=270; pts=[(20,y)]
+    for i in range(48): y+=random.gauss(mu,sd); pts.append((20+(i+1)*10,y))
+    return pts
+def line(pts): return '<path d="M'+' L'.join(f'{a:.0f},{b:.0f}' for a,b in pts)
+for k in range(90): p.append(line(walk(0,3.6))+'" fill="none" stroke="#c8d3e6" stroke-opacity="0.12" stroke-width="1"/>')
+pts=walk(-1.5,1.8); p.append(line(pts)+f'" fill="none" stroke="{ACC}" stroke-width="3"/>'+pulse(pts[-1][0]-8,pts[-1][1])+'</g>')
+p.append(f'<rect x="1" y="1" width="{W-2}" height="{H-2}" rx="16" fill="none" stroke="{ED}" stroke-width="2"/>')
+p.append(T(30,46,'LONDON · COMPUTING @ IMPERIAL',17,MUT)); p.append(T(30,108,'Naman Tiwari',56,TX,SANS,700,ls=-1))
+p.append(T(30,144,'Quant trader. Queen\'s Tower Capital',23,TX,SANS)); p.append(T(30,174,'and hackathon builder',23,SUB,SANS))
+p.append('</svg>'); save('hero-paths-sm.svg',p)
+# stats
+W,H=500,310; p=open_svg(W,H)
+for i,(v,a,b) in enumerate(stats):
+    x=30+(i%2)*236; y=74+(i//2)*146
+    p+=[T(x,y,v,46,ACC if i==0 else TX,SANS,700,ls=-1),T(x,y+32,a,17,SUB,maxw=216),T(x,y+56,b,17,MUT,maxw=216)]
+p.append(f'<line x1="30" y1="155" x2="470" y2="155" stroke="{ED}" stroke-width="2"/></svg>'); save('stats-sm.svg',p)
+# project cards
+for fname,kicker,title,lines,chips,big,biglabel,illus in MOBILE:
+    body=[T(30,48,kicker,16,ACC,maxw=445),T(30,94,title,34,TX,SANS,700,ls=-0.5,maxw=450)]
+    y=130
+    for l in wrap(' '.join(lines),20,455): body.append(T(30,y,l,20,SUB,SANS)); y+=29
+    y=chiprow(body,chips,30,y-8,474)+42
+    body+=[T(30,y,big,30,ACC,SANS,700),T(30+ws(big,30,True)+14,y-1,biglabel,17,MUT)]
+    y+=24
+    body.append(f'<g transform="translate({42-560},{y-24})"><rect x="560" y="24" width="416" height="272" rx="12" fill="{PANEL}" stroke="{ED}" stroke-width="1.5"/>'+'\n'.join(illus)+'</g>')
+    p=open_svg(500,y+272+28); p+=body; p.append('</svg>'); save(fname.replace('.svg','-sm.svg'),p)
+# small cards, still two to a row
+for fname,kicker,title,lines,dx in MINIS:
+    W,H=244,250; p=open_svg(W,H)
+    p[0]=f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{-dx*0.6:.0f} 0 250 {H}" width="250" height="{H}">'
+    p+=[T(18,36,kicker.split(' · ')[0],16,ACC),T(18,70,title,25,TX,SANS,700,maxw=222)]
+    for i,l in enumerate(wrap(' '.join(lines),18,222)): p.append(T(18,102+i*25,l,18,SUB,SANS)); assert 102+i*25<H-14,(fname,i)
+    p.append('</svg>'); save(fname.replace('.svg','-sm.svg'),p)
+# experience
+W,H=500,500; p=open_svg(W,H)
+for i,(d,org,role,v,l) in enumerate(rows):
+    y=50+i*158
+    p+=[T(30,y,d,17,MUT),T(30,y+36,org,30,TX,SANS,700),T(30,y+66,role,20,SUB,SANS),
+        T(30,y+104,v,28,ACC if i==0 else TX,SANS,700),T(30+ws(v,28,True)+14,y+103,l,17,MUT)]
+    if i<2: p.append(f'<line x1="30" y1="{y+126}" x2="470" y2="{y+126}" stroke="{ED}" stroke-width="2"/>')
+p.append('</svg>'); save('experience-rows-sm.svg',p)
+# toolbox
+body=[T(30,48,'TOOLBOX',17,MUT)]; y=chiprow(body,tools,30,68,474)+44
+for head,txt in [('ASK ME ABOUT','optimal stopping, O(1) hand evaluators, ML in production, RAG evals'),('OFF SCREEN','Zetamac 80, cricket & football 1st XI, PokerSoc, surfing'),('CURRENTLY','Building systematic strategies at QTC')]:
+    body.append(T(30,y,head,17,MUT)); y+=28
+    for l in wrap(txt,20,450): body.append(T(30,y,l,20,TX,SANS)); y+=28
+    y+=16
+p=open_svg(500,y-10); p+=body; p.append('</svg>'); save('footer-sm.svg',p)
 print('ok')

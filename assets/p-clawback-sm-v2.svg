@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 634" width="500" height="634">
+<rect x="1" y="1" width="498" height="632" rx="16" fill="#07090d" stroke="#1c2230" stroke-width="2"/>
+<text x="30" y="48" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#ff7a59">NS27 ARCTIC EXPRESS · 1 OF 200 FROM 1,500+</text>
+<text x="30" y="94" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="34" font-weight="700" fill="#f2f4f8" letter-spacing="-0.5">Clawback</text>
+<text x="30" y="130" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="400" fill="#c8d0dc">Shows loyal customers what new customers</text>
+<text x="30" y="159" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="400" fill="#c8d0dc">pay. Keenable fetches prices, Claude</text>
+<text x="30" y="188" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="400" fill="#c8d0dc">extracts them and code checks every quote</text>
+<text x="30" y="217" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="400" fill="#c8d0dc">word for word.</text>
+<rect x="30" y="238" width="91" height="30" rx="15" fill="none" stroke="#1c2230" stroke-width="2"/>
+<text x="42" y="259" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#c8d0dc">NEXT.JS</text>
+<rect x="129" y="238" width="82" height="30" rx="15" fill="none" stroke="#1c2230" stroke-width="2"/>
+<text x="141" y="259" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#c8d0dc">CLAUDE</text>
+<rect x="219" y="238" width="72" height="30" rx="15" fill="none" stroke="#1c2230" stroke-width="2"/>
+<text x="231" y="259" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#c8d0dc">CREEM</text>
+<text x="30" y="310" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="700" fill="#ff7a59">139</text>
+<text x="96.19999999999999" y="309" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="17" font-weight="400" fill="#8b95a8">COMMITS · TOP COMMITTER</text>
+<g transform="translate(-518,310)"><rect x="560" y="24" width="416" height="272" rx="12" fill="#0d1119" stroke="#1c2230" stroke-width="1.5"/><text x="590" y="56" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#8b95a8" letter-spacing="1">SAME PRODUCT, TWO PRICES</text>
+<rect x="600" y="90" width="330" height="44" rx="6" fill="#c8d3e6" fill-opacity="0.35"/>
+<text x="612" y="119" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#f2f4f8">YOU PAY</text>
+<rect x="600" y="160" width="210" height="44" rx="6" fill="#c8d3e6" fill-opacity="0.12"/>
+<text x="612" y="189" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#c8d0dc">NEW CUSTOMER</text>
+<line x1="810" y1="146" x2="930" y2="146" stroke="#ff7a59" stroke-width="2"/><line x1="810" y1="140" x2="810" y2="152" stroke="#ff7a59" stroke-width="2"/><line x1="930" y1="140" x2="930" y2="152" stroke="#ff7a59" stroke-width="2"/>
+<text x="870" y="240" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#ff7a59" text-anchor="middle" letter-spacing="1">THE GAP</text>
+<text x="870" y="264" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#8b95a8" text-anchor="middle">FEE: 20% OF IT</text></g>
+</svg>

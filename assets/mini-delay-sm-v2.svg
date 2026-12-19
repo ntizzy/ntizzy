@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 0 250 250" width="250" height="250">
+<rect x="1" y="1" width="242" height="248" rx="16" fill="#07090d" stroke="#1c2230" stroke-width="2"/>
+<text x="18" y="36" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#ff7a59">CORGI CAFE HACK</text>
+<text x="18" y="70" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="25" font-weight="700" fill="#f2f4f8">delay-repay-bot</text>
+<text x="18" y="102" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="400" fill="#c8d0dc">Reads e-ticket emails</text>
+<text x="18" y="127" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="400" fill="#c8d0dc">and works out the Delay</text>
+<text x="18" y="152" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="400" fill="#c8d0dc">Repay refund band for</text>
+<text x="18" y="177" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="400" fill="#c8d0dc">each trip.</text>
+</svg>

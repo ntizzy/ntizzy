@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 634" width="500" height="634">
+<rect x="1" y="1" width="498" height="632" rx="16" fill="#07090d" stroke="#1c2230" stroke-width="2"/>
+<text x="30" y="48" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#ff7a59">1ST OF 40 · ROUND 1 · NOV 2026</text>
+<text x="30" y="94" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="34" font-weight="700" fill="#f2f4f8" letter-spacing="-0.5">G-Research challenge</text>
+<text x="30" y="130" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="400" fill="#c8d0dc">Claim a reward and you are locked out for</text>
+<text x="30" y="159" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="400" fill="#c8d0dc">15 rounds; if two teams claim, nobody gets</text>
+<text x="30" y="188" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="400" fill="#c8d0dc">paid. One-pass lockout DP plus opponent</text>
+<text x="30" y="217" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="400" fill="#c8d0dc">models from public state.</text>
+<rect x="30" y="238" width="82" height="30" rx="15" fill="none" stroke="#1c2230" stroke-width="2"/>
+<text x="42" y="259" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#c8d0dc">PYTHON</text>
+<rect x="120" y="238" width="43" height="30" rx="15" fill="none" stroke="#1c2230" stroke-width="2"/>
+<text x="132" y="259" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#c8d0dc">DP</text>
+<rect x="171" y="238" width="120" height="30" rx="15" fill="none" stroke="#1c2230" stroke-width="2"/>
+<text x="183" y="259" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#c8d0dc">SIMULATION</text>
+<text x="30" y="310" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="700" fill="#ff7a59">29/30</text>
+<text x="131.0" y="309" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="17" font-weight="400" fill="#8b95a8">SIMULATED GAMES WON</text>
+<g transform="translate(-518,310)"><rect x="560" y="24" width="416" height="272" rx="12" fill="#0d1119" stroke="#1c2230" stroke-width="1.5"/><path d="M590,114 L599,114 L608,115 L617,116 L626,117 L635,118 L644,119 L653,121 L662,122 L671,124 L680,126 L689,128 L698,130 L707,132 L716,135 L725,137 L734,139 L743,142 L752,145 L761,147 L770,150 L779,153 L788,156 L797,159 L806,163 L815,166 L824,169 L833,173 L842,176 L851,180 L860,183 L869,187 L878,191 L887,195 L896,199 L905,203 L914,207 L923,211 L932,215 L941,220 L950,224" fill="none" stroke="#ff7a59" stroke-width="2.5"/>
+<circle cx="757" cy="195" r="4" fill="#c8d3e6" fill-opacity="0.3"/>
+<circle cx="640" cy="97" r="4" fill="#ff7a59" fill-opacity="1"/>
+<circle cx="592" cy="169" r="4" fill="#c8d3e6" fill-opacity="0.3"/>
+<circle cx="913" cy="254" r="4" fill="#c8d3e6" fill-opacity="0.3"/>
+<circle cx="790" cy="147" r="4" fill="#ff7a59" fill-opacity="1"/>
+<circle cx="605" cy="194" r="4" fill="#c8d3e6" fill-opacity="0.3"/>
+<circle cx="843" cy="180" r="4" fill="#c8d3e6" fill-opacity="0.3"/>
+<circle cx="851" cy="239" r="4" fill="#c8d3e6" fill-opacity="0.3"/>
+<circle cx="676" cy="248" r="4" fill="#c8d3e6" fill-opacity="0.3"/>
+<circle cx="772" cy="85" r="4" fill="#ff7a59" fill-opacity="1"/>
+<circle cx="803" cy="115" r="4" fill="#ff7a59" fill-opacity="1"/>
+<circle cx="728" cy="121" r="4" fill="#ff7a59" fill-opacity="1"/>
+<circle cx="627" cy="212" r="4" fill="#c8d3e6" fill-opacity="0.3"/>
+<circle cx="833" cy="125" r="4" fill="#ff7a59" fill-opacity="1"/>
+<circle cx="742" cy="252" r="4" fill="#c8d3e6" fill-opacity="0.3"/>
+<circle cx="686" cy="228" r="4" fill="#c8d3e6" fill-opacity="0.3"/>
+<circle cx="691" cy="108" r="4" fill="#ff7a59" fill-opacity="1"/>
+<circle cx="662" cy="93" r="4" fill="#ff7a59" fill-opacity="1"/>
+<circle cx="907" cy="259" r="4" fill="#c8d3e6" fill-opacity="0.3"/>
+<circle cx="726" cy="172" r="4" fill="#c8d3e6" fill-opacity="0.3"/>
+<circle cx="598" cy="185" r="4" fill="#c8d3e6" fill-opacity="0.3"/>
+<circle cx="916" cy="248" r="4" fill="#c8d3e6" fill-opacity="0.3"/>
+<circle cx="805" cy="246" r="4" fill="#c8d3e6" fill-opacity="0.3"/>
+<circle cx="798" cy="91" r="4" fill="#ff7a59" fill-opacity="1"/>
+<circle cx="663" cy="268" r="4" fill="#c8d3e6" fill-opacity="0.3"/>
+<circle cx="620" cy="162" r="4" fill="#c8d3e6" fill-opacity="0.3"/>
+<circle cx="596" cy="253" r="4" fill="#c8d3e6" fill-opacity="0.3"/>
+<circle cx="769" cy="86" r="4" fill="#ff7a59" fill-opacity="1"/>
+<circle cx="741" cy="190" r="4" fill="#c8d3e6" fill-opacity="0.3"/>
+<circle cx="820" cy="251" r="4" fill="#c8d3e6" fill-opacity="0.3"/>
+<circle cx="799" cy="235" r="4" fill="#c8d3e6" fill-opacity="0.3"/>
+<circle cx="809" cy="78" r="4" fill="#ff7a59" fill-opacity="1"/>
+<circle cx="610" cy="159" r="4" fill="#c8d3e6" fill-opacity="0.3"/>
+<circle cx="808" cy="240" r="4" fill="#c8d3e6" fill-opacity="0.3"/>
+<circle cx="687" cy="71" r="4" fill="#ff7a59" fill-opacity="1"/>
+<circle cx="949" cy="246" r="4" fill="#c8d3e6" fill-opacity="0.3"/>
+<text x="590" y="56" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#8b95a8" letter-spacing="1">CLAIM ABOVE THE LINE</text>
+<text x="950" y="288" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#8b95a8" text-anchor="end" letter-spacing="1">ROUNDS →</text></g>
+</svg>
