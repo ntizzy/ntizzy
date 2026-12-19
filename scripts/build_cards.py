@@ -51,8 +51,8 @@ p.append(T(40,354,'1ST OF 40 · G-RESEARCH ROUND 1',16,MUT,ls=2))
 p.append('</svg>'); save('hero-paths.svg',p)
 
 # ---------- pills ----------
-for name,label in [('pill-linkedin','LINKEDIN ↗'),('pill-repos','ALL REPOS ↗')]:
-    W,H=220,48
+for name,label in [('btn-linkedin','LINKEDIN ↗'),('btn-repos','ALL REPOS ↗')]:
+    W,H=round(44+wm(label,16,2)+26),48
     p=[f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}">',
        f'<rect x="1" y="1" width="{W-2}" height="{H-2}" rx="23" fill="{BG}" stroke="{ED}" stroke-width="2"/>',
        f'<circle cx="28" cy="24" r="4" fill="{ACC}"/>', T(44,30,label,16,TX,ls=2,maxw=160), '</svg>']
@@ -104,13 +104,13 @@ for i,_ in enumerate(xs):
     v+=random.gauss(drift,3.2); pr.append(v)
 def ma(a,n): return [sum(a[max(0,i-n+1):i+1])/len(a[max(0,i-n+1):i+1]) for i in range(len(a))]
 fast,slow=ma(pr,6),ma(pr,22)
-cross=next(i for i in range(25,len(xs)) if fast[i-1]>=slow[i-1] and fast[i]<slow[i])
+cross=max(i for i in range(25,len(xs)) if fast[i-1]>=slow[i-1] and fast[i]<slow[i])
 il=[ '<path d="M'+' L'.join(f'{x},{y:.0f}' for x,y in zip(xs,pr))+'" fill="none" stroke="#c8d3e6" stroke-opacity="0.35" stroke-width="1.2"/>',
      '<path d="M'+' L'.join(f'{x},{y:.0f}' for x,y in zip(xs,fast))+f'" fill="none" stroke="{ACC}" stroke-width="2"/>',
      '<path d="M'+' L'.join(f'{x},{y:.0f}' for x,y in zip(xs,slow))+f'" fill="none" stroke="{ACC2}" stroke-width="2"/>',
      f'<circle cx="{xs[cross]}" cy="{fast[cross]:.0f}" r="9" fill="none" stroke="{TX}" stroke-width="1.5"/>',
      T(584,56,'FAST MA',16,ACC), T(680,56,'SLOW MA',16,ACC2)]
-card('p-millennium.svg','1ST OF 20 ON P&L · NOV 2026','Millennium × AmplifyME',
+card('p-millennium-x.svg','1ST OF 20 ON P&L · NOV 2026','Millennium × AmplifyME',
      ['Live trading sim, 20 teams picked from 500+.','Golden-cross trend-following, filtering false breaks;','cut size and tightened stops around macro news.'],
      ['TREND','RISK','LIVE SIM'],'1st/20','ON P&L',il)
 
@@ -170,8 +170,10 @@ card('p-clawback.svg','NS27 ARCTIC EXPRESS · 1 OF 200 FROM 1,500+','Clawback',
      ['NEXT.JS','CLAUDE','CREEM'],'139','COMMITS · TOP COMMITTER',il)
 
 # mini cards
-def mini(fname,kicker,title,lines,art):
+def mini(fname,kicker,title,lines,art,dx):
+    # 490-wide card on a 500-wide canvas, so two of them fill a row with a 20px gutter
     W,H=490,190; p=open_svg(W,H)
+    p[0]=f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{-dx} 0 500 {H}" width="500" height="{H}">'
     p.append(T(28,46,kicker,16,ACC,ls=1,maxw=430)); p.append(T(28,84,title,26,TX,SANS,700,maxw=300))
     for i,l in enumerate(lines): p.append(T(28,118+i*24,l,16,SUB,SANS,maxw=300))
     p+=art; p.append('</svg>'); save(fname,p)
@@ -180,29 +182,29 @@ sk=[(400,70),(400,96),(376,100),(424,100),(362,124),(438,118),(352,148),(452,104
 bones=[(0,1),(1,2),(1,3),(2,4),(4,6),(3,5),(5,7),(1,8),(1,9),(8,10),(9,11)]
 art=[f'<line x1="{sk[a][0]}" y1="{sk[a][1]}" x2="{sk[b][0]}" y2="{sk[b][1]}" stroke="#c8d3e6" stroke-opacity="0.4" stroke-width="2"/>' for a,b in bones]
 art+=[f'<circle cx="{x}" cy="{y}" r="4" fill="{ACC if i==7 else "#c8d3e6"}"/>' for i,(x,y) in enumerate(sk)]
-mini('m-kinetic.svg','SNOWFLAKE · NOV 2026','kinetic-ring',['MediaPipe pose drives a three.js','boxing game. I added goalkeeper','difficulty, grades, replay tests.'],art)
+mini('mini-kinetic.svg','SNOWFLAKE · NOV 2026','kinetic-ring',['MediaPipe pose drives a three.js','boxing game. I added goalkeeper','difficulty, grades, replay tests.'],art,0)
 # delay repay: clock
 art=[f'<circle cx="400" cy="100" r="50" fill="none" stroke="#c8d3e6" stroke-opacity="0.4" stroke-width="2"/>',
      f'<path d="M400,100 L400,50 A50,50 0 0,1 450,100 Z" fill="{ACC}" fill-opacity="0.35"/>',
      f'<line x1="400" y1="100" x2="400" y2="60" stroke="{TX}" stroke-width="2"/><line x1="400" y1="100" x2="436" y2="100" stroke="{ACC}" stroke-width="2"/>',
      T(400,176,'+15 MIN',16,ACC,anchor='middle')]
-mini('m-delay.svg','CORGI CAFE HACK · NOV 2026','delay-repay-bot',['Reads e-ticket emails and','works out the Delay Repay','refund band for each trip.'],art)
+mini('mini-delay.svg','CORGI CAFE HACK · NOV 2026','delay-repay-bot',['Reads e-ticket emails and','works out the Delay Repay','refund band for each trip.'],art,10)
 
 # ---------- experience ----------
-W,H=1000,352; p=open_svg(W,H)
+W,H=1000,380; p=open_svg(W,H)
 rows=[('OCT 26 – NOW',"Queen's Tower Capital",'Quant trader/researcher · 1 of 8 first-years','+13.7%','IN 13 TRADING DAYS'),
       ('MAR – SEP 26','NewDay','AI · ML · data engineering intern','6k+','ACCOUNTS SCORED DAILY'),
       ('DEC 25 – JUN 26','A* AI','Lead AI developer · team of 15','10k+','USERS · £5K+ MRR')]
-p.append(f'<line x1="56" y1="60" x2="56" y2="270" stroke="{ED}" stroke-width="2"/>')
+p.append(f'<line x1="56" y1="60" x2="56" y2="280" stroke="{ED}" stroke-width="2"/>')
 for i,(d,org,role,v,l) in enumerate(rows):
-    y=74+i*92
+    y=64+i*112
     if i==0: p.append(pulse(56,y-6,ACC,5))
     else: p.append(f'<circle cx="56" cy="{y-6}" r="5" fill="{PANEL}" stroke="#c8d3e6" stroke-width="2"/>')
     p.append(T(84,y,d,16,MUT,ls=1))
     p.append(T(84,y+34,org,26,TX,SANS,700,maxw=420)); p.append(T(84,y+60,role,17,SUB,SANS,maxw=560))
     p.append(T(960,y+30,v,30,ACC if i==0 else TX,SANS,700,anchor='end')); p.append(T(960,y+56,l,16,MUT,anchor='end',ls=1))
-    if i<2: p.append(f'<line x1="84" y1="{y+78}" x2="960" y2="{y+78}" stroke="{ED}" stroke-width="1"/>')
-p.append('</svg>'); save('experience-timeline.svg',p)
+    if i<2: p.append(f'<line x1="84" y1="{y+82}" x2="960" y2="{y+82}" stroke="{ED}" stroke-width="1"/>')
+p.append('</svg>'); save('experience-rows.svg',p)
 
 # ---------- footer ----------
 W,H=1000,300; p=open_svg(W,H)
