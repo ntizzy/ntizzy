@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300">
+<rect x="1" y="1" width="998" height="298" rx="16" fill="#07090d" stroke="#1c2230" stroke-width="2"/>
+<text x="40" y="52" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#8b95a8" letter-spacing="2">TOOLBOX</text>
+<rect x="40" y="70" width="92" height="30" rx="15" fill="none" stroke="#1c2230" stroke-width="2"/>
+<text x="54" y="91" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#c8d0dc" letter-spacing="1">PYTHON</text>
+<rect x="141.6" y="70" width="134" height="30" rx="15" fill="none" stroke="#1c2230" stroke-width="2"/>
+<text x="155.6" y="91" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#c8d0dc" letter-spacing="1">TYPESCRIPT</text>
+<rect x="285.6" y="70" width="60" height="30" rx="15" fill="none" stroke="#1c2230" stroke-width="2"/>
+<text x="299.6" y="91" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#c8d0dc" letter-spacing="1">SQL</text>
+<rect x="355.40000000000003" y="70" width="81" height="30" rx="15" fill="none" stroke="#1c2230" stroke-width="2"/>
+<text x="369.40000000000003" y="91" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#c8d0dc" letter-spacing="1">REACT</text>
+<rect x="446.40000000000003" y="70" width="102" height="30" rx="15" fill="none" stroke="#1c2230" stroke-width="2"/>
+<text x="460.40000000000003" y="91" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#c8d0dc" letter-spacing="1">NEXT.JS</text>
+<rect x="558.6" y="70" width="113" height="30" rx="15" fill="none" stroke="#1c2230" stroke-width="2"/>
+<text x="572.6" y="91" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#c8d0dc" letter-spacing="1">POSTGRES</text>
+<rect x="681.4" y="70" width="113" height="30" rx="15" fill="none" stroke="#1c2230" stroke-width="2"/>
+<text x="695.4" y="91" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#c8d0dc" letter-spacing="1">SUPABASE</text>
+<rect x="804.1999999999999" y="70" width="60" height="30" rx="15" fill="none" stroke="#1c2230" stroke-width="2"/>
+<text x="818.1999999999999" y="91" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#c8d0dc" letter-spacing="1">AWS</text>
+<rect x="40" y="112" width="92" height="30" rx="15" fill="none" stroke="#1c2230" stroke-width="2"/>
+<text x="54" y="133" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#c8d0dc" letter-spacing="1">DOCKER</text>
+<rect x="141.6" y="112" width="123" height="30" rx="15" fill="none" stroke="#1c2230" stroke-width="2"/>
+<text x="155.6" y="133" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#c8d0dc" letter-spacing="1">SNOWFLAKE</text>
+<rect x="275.0" y="112" width="102" height="30" rx="15" fill="none" stroke="#1c2230" stroke-width="2"/>
+<text x="289.0" y="133" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#c8d0dc" letter-spacing="1">AIRFLOW</text>
+<rect x="387.2" y="112" width="113" height="30" rx="15" fill="none" stroke="#1c2230" stroke-width="2"/>
+<text x="401.2" y="133" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#c8d0dc" letter-spacing="1">LIGHTGBM</text>
+<rect x="510.0" y="112" width="92" height="30" rx="15" fill="none" stroke="#1c2230" stroke-width="2"/>
+<text x="524.0" y="133" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#c8d0dc" letter-spacing="1">PANDAS</text>
+<rect x="611.6" y="112" width="123" height="30" rx="15" fill="none" stroke="#1c2230" stroke-width="2"/>
+<text x="625.6" y="133" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#c8d0dc" letter-spacing="1">SAGEMAKER</text>
+<rect x="745.0" y="112" width="102" height="30" rx="15" fill="none" stroke="#1c2230" stroke-width="2"/>
+<text x="759.0" y="133" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#c8d0dc" letter-spacing="1">HASKELL</text>
+<text x="40" y="184" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#8b95a8" letter-spacing="2">ASK ME ABOUT</text>
+<text x="220" y="184" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#c8d0dc">optimal stopping · O(1) hand evaluators · ML in prod · RAG evals</text>
+<text x="40" y="214" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#8b95a8" letter-spacing="2">OFF SCREEN</text>
+<text x="220" y="214" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#c8d0dc">Zetamac 80 · cricket &amp; football 1st XI · PokerSoc · surfing</text>
+<text x="40" y="258" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" fill="#f2f4f8" letter-spacing="2">CURRENTLY · <tspan fill="#c8d0dc">BUILDING SYSTEMATIC STRATEGIES AT QTC</tspan></text>
+<rect x="614" y="243" width="10" height="18" fill="#ff7a59"><animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/></rect>
+</svg>

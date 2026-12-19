@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 190" width="490" height="190">
+<rect x="1" y="1" width="488" height="188" rx="16" fill="#07090d" stroke="#1c2230" stroke-width="2"/>
+<text x="28" y="46" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#ff7a59" letter-spacing="1">SNOWFLAKE · NOV 2026</text>
+<text x="28" y="84" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="700" fill="#f2f4f8">kinetic-ring</text>
+<text x="28" y="118" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="400" fill="#c8d0dc">MediaPipe pose drives a three.js</text>
+<text x="28" y="142" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="400" fill="#c8d0dc">boxing game. I added goalkeeper</text>
+<text x="28" y="166" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="400" fill="#c8d0dc">difficulty, grades, replay tests.</text>
+<line x1="400" y1="70" x2="400" y2="96" stroke="#c8d3e6" stroke-opacity="0.4" stroke-width="2"/>
+<line x1="400" y1="96" x2="376" y2="100" stroke="#c8d3e6" stroke-opacity="0.4" stroke-width="2"/>
+<line x1="400" y1="96" x2="424" y2="100" stroke="#c8d3e6" stroke-opacity="0.4" stroke-width="2"/>
+<line x1="376" y1="100" x2="362" y2="124" stroke="#c8d3e6" stroke-opacity="0.4" stroke-width="2"/>
+<line x1="362" y1="124" x2="352" y2="148" stroke="#c8d3e6" stroke-opacity="0.4" stroke-width="2"/>
+<line x1="424" y1="100" x2="438" y2="118" stroke="#c8d3e6" stroke-opacity="0.4" stroke-width="2"/>
+<line x1="438" y1="118" x2="452" y2="104" stroke="#c8d3e6" stroke-opacity="0.4" stroke-width="2"/>
+<line x1="400" y1="96" x2="388" y2="140" stroke="#c8d3e6" stroke-opacity="0.4" stroke-width="2"/>
+<line x1="400" y1="96" x2="412" y2="140" stroke="#c8d3e6" stroke-opacity="0.4" stroke-width="2"/>
+<line x1="388" y1="140" x2="384" y2="170" stroke="#c8d3e6" stroke-opacity="0.4" stroke-width="2"/>
+<line x1="412" y1="140" x2="416" y2="170" stroke="#c8d3e6" stroke-opacity="0.4" stroke-width="2"/>
+<circle cx="400" cy="70" r="4" fill="#c8d3e6"/>
+<circle cx="400" cy="96" r="4" fill="#c8d3e6"/>
+<circle cx="376" cy="100" r="4" fill="#c8d3e6"/>
+<circle cx="424" cy="100" r="4" fill="#c8d3e6"/>
+<circle cx="362" cy="124" r="4" fill="#c8d3e6"/>
+<circle cx="438" cy="118" r="4" fill="#c8d3e6"/>
+<circle cx="352" cy="148" r="4" fill="#c8d3e6"/>
+<circle cx="452" cy="104" r="4" fill="#ff7a59"/>
+<circle cx="388" cy="140" r="4" fill="#c8d3e6"/>
+<circle cx="412" cy="140" r="4" fill="#c8d3e6"/>
+<circle cx="384" cy="170" r="4" fill="#c8d3e6"/>
+<circle cx="416" cy="170" r="4" fill="#c8d3e6"/>
+</svg>

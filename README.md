@@ -1,74 +1,31 @@
-<div align="center">
+<!-- Naman Tiwari · profile README. Theme: Monte Carlo. Cards live in assets/. -->
 
-<img src="assets/hero.svg" width="100%" alt="Final table. Naman Tiwari, holding ace-king. Computing at Imperial, quant trader, hackathon builder. Seat 1, London, final-table finish against 200+ bots." />
+<img src="assets/hero.svg" width="100%" alt="Naman Tiwari. Quant trader at Queen's Tower Capital and hackathon builder, Computing at Imperial, London. 170 simulated price paths, with one coral path breaking out above the rest. 1st of 20 at Millennium × AmplifyME; 1st of 40 in G-Research Round 1." />
 
-<a href="https://www.linkedin.com/in/naman-tiwari-906935326/"><img src="assets/chip-linkedin.svg" width="200" alt="LinkedIn" /></a>
-<a href="https://github.com/ntizzy?tab=repositories"><img src="assets/chip-repos.svg" width="200" alt="Repos" /></a>
+<a href="https://www.linkedin.com/in/naman-tiwari-906935326/"><img src="assets/pill-linkedin.svg" height="40" alt="LinkedIn" /></a>&nbsp;
+<a href="https://github.com/ntizzy?tab=repositories"><img src="assets/pill-repos.svg" height="40" alt="All repos" /></a>
 
-</div>
+<img src="assets/stats.svg" width="100%" alt="+13.7% in 13 trading days at Queen's Tower Capital, top P&L of 8. 1st of 20 at Millennium × AmplifyME, teams picked from 500+ applicants. 1st of 40 in G-Research Round 1, from 2,000+ applicants. 10k+ users and £5k+ MRR at A* AI." />
 
-<img src="assets/player.svg" width="100%" alt="Player HUD for ntizzy, seat 1. Seat: quant trader/researcher at Queen's Tower Capital. Game: systematic trading, production ML, agents. School: BEng Computing, Imperial College London. Past tables: NewDay AI/ML/data engineering, A* AI lead AI developer. Off the felt: cricket and football 1st XI, surfing. Stats: +13.7% in 13 days at QTC; 1st of 20 at Millennium; 1st of 40 at G-Research; final table against 200+ bots; 10k+ A* AI users." />
+<img src="assets/t-01.svg" width="100%" alt="01 Trading and research" />
 
-## ♠ Chip count · my career as a tournament
+<img src="assets/p-millennium.svg" width="100%" alt="Millennium × AmplifyME, Nov 2026: 1st of 20 on P&L in a live trading simulation, teams picked from 500+. Golden-cross trend-following that filtered false breakouts, cut size and tightened stops around macro news." />
 
-<img src="assets/chipcount.svg" width="100%" alt="Chip stacks growing level by level since December 2025. L1 A* AI, lead AI developer, 15 people. L2 NewDay, data engineering intern. L3 NewDay, ML engineering intern, model in production. L4 NewDay, AI engineering intern, RAG evals. L5 Queen's Tower Capital, 1 of 8 first-years. L6 G-Research 1st of 40 and Millennium 1st of 20. L7 Build Circuit 26, 1st in the Voice and Video track. L8 NS27 Arctic Express, picked from 1,500+." />
+<a href="https://github.com/ntizzy/gresearch-trading-game"><img src="assets/p-gresearch.svg" width="100%" alt="G-Research Quant Challenge, Nov 2026: 1st of 40 in Round 1. Claiming a reward locks you out for 15 rounds, and if two teams claim, nobody gets paid. One-pass lockout DP plus opponent-claim models from public state; 1st in 29 of 30 simulated games." /></a>
 
-## ♥ Hand history · hackathons and competitions
+<img src="assets/p-poker.svg" width="100%" alt="Poker bot, Imperial AI Hackathon, sponsored by Jane Street and Optiver: final table of 200+ teams. 8-max no-limit hold'em agent under a 10 ms limit. O(1) bitwise 7-card evaluator with 49,205 rank keys and 8,192 flush masks; 2,000 Monte Carlo equity trials in under 1 ms; Beta-Binomial opponent ranges." />
 
-| Date | Table | How I played it | Finish |
-|---|---|---|---|
-| Nov 2026 | **Millennium × AmplifyME** live trading sim · 20 teams picked from 500+ | Golden-cross trend-following; filtered false breakouts in sideways markets, cut size and tightened stops around macro news | 🏆 **1st of 20 on P&L** |
-| Nov 2026 | **G-Research London Quant Challenge** · 40 teams from 2,000+ | Lockout DP for an optimal-stopping game, opponent-claim model from public state · [solver notes below](#-solver-notes--g-research-trading-game) | 🏆 **1st of 40, Round 1** |
-| Nov 2026 | **Imperial AI Hackathon** poker bots · Jane Street & Optiver · 200+ teams | 8-max NLHE agent under a 10 ms limit: O(1) bitwise 7-card evaluator (49,205 rank keys, 8,192 flush masks), 2,000 Monte Carlo equity trials in <1 ms, Beta-Binomial opponent ranges | 🃏 **Final table** |
-| 28 Nov 2026 | **Build Circuit 26** · Deen Developers, London · team of 3 | [`aftershock`](https://github.com/ntizzy/aftershock): ElevenLabs voice agents roll-call 340 residents in 133 households in 25 languages via tool calls to Supabase Edge Functions; an atomic `hold_room()` in Postgres stops double-booking while the allocator re-plans live | 🏆 **1st, Voice & Video Agents track** |
-| 3 Dec 2026 | **NS27 Arctic Express** · 200 on the day from 1,500+ · team of 4 | [`clawback`](https://github.com/ntizzy/clawback): Keenable fetches operators' new-customer prices, Claude extracts price and quote, code checks the quote word for word; CREEM checkout at 20% of the proven gap | Top committer (139 commits) |
-| 21 Nov 2026 | Hackathon build · Snowflake | [`kinetic-ring`](https://github.com/ntizzy/kinetic-ring): MediaPipe pose in a Web Worker classifies punches live in three.js; events batched into Snowflake feed a Cortex coach card | Goalkeeper gameplay layer, seeded replay tests |
-| 30 Nov 2026 | Corgi Cafe hack · theme *save time* | [`delay-repay-bot`](https://github.com/ntizzy/delay-repay-bot): regex parser for e-ticket emails; Delay Repay bands as pure functions shared by every screen | Built most of the app |
+<img src="assets/t-02.svg" width="100%" alt="02 Hackathon builds" />
 
-## ♦ Solver notes · G-Research trading game
+<a href="https://github.com/ntizzy/aftershock"><img src="assets/p-aftershock.svg" width="100%" alt="Aftershock, Build Circuit 26: 1st in the Voice and Video Agents track, team of 3. Voice agents roll-call 340 residents in 133 households in 25 languages after an earthquake; an atomic hold_room() in Postgres stops double-booking while the allocator re-plans live." /></a>
 
-Every round all teams see the same random reward. Taking it locks you out for 15 rounds, and if two teams take it, nobody gets paid. Fold or call, every round. Code, simulator and benchmark: [`gresearch-trading-game`](https://github.com/ntizzy/gresearch-trading-game).
+<a href="https://github.com/ntizzy/clawback"><img src="assets/p-clawback.svg" width="100%" alt="Clawback, NS27 Arctic Express, one of 200 picked from 1,500+, team of 4. Shows loyal customers what new customers pay: Keenable fetches prices, Claude extracts them and code checks every quote word for word. Top committer with 139 commits." /></a>
 
-```text
-call X  iff  X > d[n] = V[n-1] - V[n-16]        # pot odds: the rounds a lockout costs
-V[n]        = V[n-1] + E[(X - d[n])+]            # one-pass DP; threshold falls as the game ends
-value(X)    = X · P(no free opponent claims X)   # reads taken from public lock changes
-```
+<a href="https://github.com/ntizzy/kinetic-ring"><img src="assets/m-kinetic.svg" width="49%" alt="kinetic-ring, Snowflake hackathon: MediaPipe pose drives a three.js boxing game; I added goalkeeper difficulty, grades and replay tests." /></a>
+<a href="https://github.com/ntizzy/delay-repay-bot"><img src="assets/m-delay.svg" width="49%" alt="delay-repay-bot, Corgi Cafe hack: reads e-ticket emails and works out the Delay Repay refund band for each trip." /></a>
 
-- Opponent reads from public state only: free at t-2 and locked at t-1 means they claimed, giving each opponent's P(claim | reward)
-- DP refitted on collision-adjusted values, with a claim-rate damper when claims keep colliding
-- Own simulator of the collision rule: **1st in 29 of 30** simulated 24-team games against cutoff bots
+<img src="assets/t-03.svg" width="100%" alt="03 Experience" />
 
-## ♣ Cash games · experience
+<img src="assets/experience.svg" width="100%" alt="Queen's Tower Capital, Oct 2026 to now: quant trader/researcher, 1 of 8 first-years, +13.7% in 13 trading days. NewDay, Mar to Sep 2026: AI, ML and data engineering intern, credit-risk model scoring 6k+ accounts daily. A* AI, Dec 2025 to Jun 2026: lead AI developer of a 15-person team, 10k+ users, £5k+ MRR." />
 
-| Room | Seat | Dates | Biggest pot |
-|---|---|---|---|
-| **Queen's Tower Capital** | Quant trader/researcher · 1 of 8 first-years (<5% acceptance) | Oct 2026 – now | **+13.7% in 13 days**, top P&L of 8 |
-| **NewDay** | AI · ML · data engineering intern | Mar – Sep 2026 | LightGBM credit-risk model scoring **6k+** accounts daily; RAG assistant evaluated on **6** metrics; SQL reconciliation across **2,000+** tables |
-| **A\* AI** | Lead AI developer · Sterling VC-backed | Dec 2025 – Jun 2026 | Led **15** people; **10k+** users, **1k+** paid subscriptions, **£5k+ MRR** |
-
-## 🂡 Other tables · repos
-
-| Repo | What it is |
-|---|---|
-| [`gresearch-trading-game`](https://github.com/ntizzy/gresearch-trading-game) | My G-Research strategy, simulator and benchmark |
-| [`aftershock`](https://github.com/ntizzy/aftershock) · [`clawback`](https://github.com/ntizzy/clawback) · [`kinetic-ring`](https://github.com/ntizzy/kinetic-ring) · [`delay-repay-bot`](https://github.com/ntizzy/delay-repay-bot) | Team hackathon builds, forked with my part written up in each README |
-| [My commits to `rohansharmacode/motion-boxing`](https://github.com/rohansharmacode/motion-boxing/commits?author=ntizzy) | UI kit, API client and game integration, merged into the team repo by pull request |
-
-## 🪙 Chip rack · stack
-
-<img src="https://skillicons.dev/icons?i=python,ts,js,react,nextjs,postgres,supabase,aws,docker,githubactions,threejs,haskell,matlab&theme=dark" alt="Python, TypeScript, JavaScript, React, Next.js, Postgres, Supabase, AWS, Docker, GitHub Actions, three.js, Haskell, MATLAB" />
-
-`Snowflake` `Airflow` `LightGBM` `NumPy` `pandas` `FastAPI` `LangChain` `pytest` `Streamlit` `SageMaker` `Bedrock` `AWS CDK`
-
-## 🎴 Next hand · right now
-
-<img src="assets/nexthand.svg" width="100%" alt="Next hand. Pre-flop, building: systematic strategies at Queen's Tower Capital; backtesting tools for the QTC desk; hackathon builds, voice agents and LLM tools. Reads, ask me about: optimal stopping and lockout DPs (G-Research); O(1) poker hand evaluators (final table); shipping ML to production (SageMaker, Snowflake); RAG evals (answer correctness, F1). Off the felt: Zetamac 80, cricket 1st XI, football 1st XI, poker at Imperial PokerSoc; also swimming, surfing, mango farming." />
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=ntizzy&theme=dark&hide_border=true&background=0B2A1F&ring=D9B45A&fire=D6334A&currStreakLabel=D9B45A&sideLabels=F1E9D6&currStreakNum=F1E9D6&sideNums=F1E9D6&dates=93AD9F" alt="GitHub contribution streak" />
-
-`GG · SEE YOU AT THE NEXT TABLE ♠♥♦♣`
-
-</div>
+<img src="assets/footer.svg" width="100%" alt="Toolbox: Python, TypeScript, SQL, React, Next.js, Postgres, Supabase, AWS, Docker, Snowflake, Airflow, LightGBM, pandas, SageMaker, Haskell. Ask me about optimal stopping, O(1) hand evaluators, ML in production and RAG evals. Off screen: Zetamac 80, cricket and football 1st XI, Imperial PokerSoc, surfing. Currently building systematic strategies at QTC." />
