@@ -1,4 +1,5 @@
-<!-- Naman Tiwari · profile README. Theme: Monte Carlo. Cards live in assets/. -->
+<!-- Naman Tiwari · profile README. Theme: Monte Carlo. Cards live in assets/.
+     assets/paths.svg is redrawn every day by .github/workflows/paths.yml (scripts/paths.py) -->
 
 <picture><source media="(max-width: 600px)" srcset="assets/hero-paths-sm-v2.svg" /><img src="assets/hero-paths-v2.svg" width="100%" alt="Naman Tiwari. Quant trader at Queen's Tower Capital and hackathon builder, Computing at Imperial, London. 170 simulated price paths, with one coral path breaking out above the rest. 1st of 20 at Millennium × AmplifyME; 1st of 40 in G-Research Round 1." /></picture>
 
@@ -26,5 +27,9 @@
 ## Experience
 
 <picture><source media="(max-width: 600px)" srcset="assets/experience-rows-sm-v2.svg" /><img src="assets/experience-rows-v2.svg" width="100%" alt="Queen's Tower Capital, Oct 2026 to now: quant trader/researcher, 1 of 8 first-years, +13.7% in 13 trading days. NewDay, Mar to Sep 2026: AI, ML and data engineering intern, credit-risk model scoring 6k+ accounts daily. A* AI, Dec 2025 to Jun 2026: lead AI developer of a 15-person team, 10k+ users, £5k+ MRR." /></picture>
+
+## Activity
+
+<img src="assets/paths.svg" width="100%" alt="GitHub contributions over the last 52 weeks drawn as a random walk, with 80 simulated paths for the next 12 weeks. Redrawn every day." />
 
 <picture><source media="(max-width: 600px)" srcset="assets/footer-sm-v2.svg" /><img src="assets/footer-v2.svg" width="100%" alt="Toolbox: Python, TypeScript, SQL, React, Next.js, Postgres, Supabase, AWS, Docker, Snowflake, Airflow, LightGBM, pandas, SageMaker, Haskell. Ask me about optimal stopping, O(1) hand evaluators, ML in production and RAG evals. Off screen: Zetamac 80, cricket and football 1st XI, Imperial PokerSoc, surfing. Currently building systematic strategies at QTC." /></picture>
